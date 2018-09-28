@@ -5,6 +5,9 @@
 ### TX2  
 
 ### SCX10  
+1. 메인모터  
+2. 서브모터  
+3. 모터 드라이버(변속기)  
 
 ## Sites for help  
 
@@ -12,6 +15,6 @@
 [JetsonHacks](https://www.jetsonhacks.com/)  
 [Youtube-Jetson-GPIO](https://www.youtube.com/watch?v=AZ05DeB_Ypo&feature=youtu.be)  
 [E-Linux](https://elinux.org/Jetson_TX2)  
-### SCX10(부품 관련)  
-[RC car shop](https://youtu.be/o6JAHHKKaOU)  
+  
+
 
