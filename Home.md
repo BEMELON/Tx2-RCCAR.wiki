@@ -19,6 +19,7 @@
 ### TX2  
 [JetsonHacks](https://www.jetsonhacks.com/)  
 [Youtube-Jetson-GPIO](https://www.youtube.com/watch?v=AZ05DeB_Ypo&feature=youtu.be)  
+[GPIO Hearders - JetsonHacks](https://www.jetsonhacks.com/nvidia-jetson-tx2-j21-header-pinout/)  
 [E-Linux](https://elinux.org/Jetson_TX2)  
   
 
