@@ -11,7 +11,7 @@
 1. 메인모터  
 2. 서브모터  
 3. 모터 드라이버(변속기)  
-4. 배터리  
+4. [배터리](https://github.com/BEMELON/Tx2-RCCAR/wiki/Battery)  
 
 
 ## Sites for help  
