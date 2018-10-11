@@ -10,7 +10,7 @@
 ### What we needs?  
 1. 메인모터  
 2. 서브모터  
-3. 모터 드라이버(변속기)[https://github.com/BEMELON/Tx2-RCCAR/wiki/%EB%AA%A8%ED%84%B0%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84]  
+3. [모터 드라이버(변속기)](https://github.com/BEMELON/Tx2-RCCAR/wiki/%EB%AA%A8%ED%84%B0%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84)  
 4. [배터리](https://github.com/BEMELON/Tx2-RCCAR/wiki/Battery)  
 
 
