@@ -17,7 +17,7 @@
 ## Sites for help  
 
 ### TX2  
-[MitRaceCar - Github](https://github.com/mit-racecar)
+[MitRaceCar - Github](https://github.com/mit-racecar)  
 [JetsonHacks](https://www.jetsonhacks.com/)  
 [Youtube-Jetson-GPIO](https://www.youtube.com/watch?v=AZ05DeB_Ypo&feature=youtu.be)  
 [GPIO Hearders - JetsonHacks](https://www.jetsonhacks.com/nvidia-jetson-tx2-j21-header-pinout/)  
