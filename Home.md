@@ -23,6 +23,8 @@
 [GPIO Hearders - JetsonHacks](https://www.jetsonhacks.com/nvidia-jetson-tx2-j21-header-pinout/)  
 [E-Linux](https://elinux.org/Jetson_TX2)  
   
-### ESC  
+### VESC  
 [RACECARJ - Github](https://github.com/RacecarJ)
 
+### YOLO 
+[Train custon Data](https://github.com/AlexeyAB/darknet#how-to-train-to-detect-your-custom-objects)  
