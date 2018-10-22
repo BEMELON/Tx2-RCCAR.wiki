@@ -3,7 +3,12 @@
 ## Info  
 
 ### TX2  
-
+ MIT-RCcar를 만드려고 하는데, 결국 필요한 과정은   
+1. Tx2 리눅스 커널 빌드  
+2. 하드웨어 드라이버 설치  
+3. ROS, rosbase, Catkin Workspace 설치  
+4. MIT RacecCar ROS package, VESC, Ackerman Steering, ZED ROS Package 공부 및 설치  
+할거 많다... 
 ### SCX10  
 실 차량의 1/10 크기, Full metal로 이루어진 차량 프레임워크  
 
