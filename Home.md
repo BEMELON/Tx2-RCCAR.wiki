@@ -35,3 +35,4 @@
 ### YOLO 
 [Train custon Data](https://github.com/AlexeyAB/darknet#how-to-train-to-detect-your-custom-objects)  
 [Labeling Train Data](https://github.com/AlexeyAB/Yolo_mark)  
+[Trash DATASET](https://drive.google.com/drive/folders/0B3P9oO5A3RvSUW9qTG11Ul83TEE)  
